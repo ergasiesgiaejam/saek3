@@ -1,0 +1,14 @@
+<form method="post">
+<input name="user" placeholder="username">
+<button>login</button>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</form>
+{% if msg %}<p>{{ msg }}</p>{% endif %}
+<div class="container">
+  <div class="card">
+    <h1>Hello World</h1>
+    <p>This website now looks clean and modern.</p>
+    <button>Click me</button>
+  </div>
+</div>
